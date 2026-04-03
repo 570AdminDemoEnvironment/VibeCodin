@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenThumb Gardens — Professional Gardening Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">GreenThumb<span class="logo-accent">Gardens</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Our Work</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="hero-tagline">Professional Gardening Services</p>
+            <h1>Transform Your Outdoor Space Into a <span class="text-accent">Living Masterpiece</span></h1>
+            <p class="hero-description">From lawn care to landscape design, we bring passion, expertise, and artistry to every garden we touch. Serving the local community for over 15 years.</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary">Book a Service</a>
+                <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Gardens Transformed</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#services"><span></span></a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">What We Offer</p>
+                <h2>Our <span class="text-accent">Services</span></h2>
+                <p class="section-desc">Comprehensive gardening solutions tailored to your needs and budget</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🌱</div>
+                    <h3>Lawn Care & Maintenance</h3>
+                    <p>Regular mowing, edging, fertilising, and weed control to keep your lawn lush and pristine all year round.</p>
+                    <span class="service-price">From £35/visit</span>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">🌳</div>
+                    <h3>Garden Design & Landscaping</h3>
+                    <p>Complete garden transformations — from concept sketches to planting. We create outdoor spaces that inspire.</p>
+                    <span class="service-price">From £500/project</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>Hedge Trimming & Pruning</h3>
+                    <p>Expert shaping and maintenance for hedges, shrubs, and ornamental trees to keep your garden tidy.</p>
+                    <span class="service-price">From £45/session</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌸</div>
+                    <h3>Planting & Flower Beds</h3>
+                    <p>Seasonal planting schemes, flower bed creation, and border maintenance for year-round colour and interest.</p>
+                    <span class="service-price">From £60/session</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧹</div>
+                    <h3>Garden Clearance</h3>
+                    <p>Full garden clearances, waste removal, and site preparation. We tackle overgrown and neglected spaces.</p>
+                    <span class="service-price">From £150/job</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🪨</div>
+                    <h3>Patio & Fencing</h3>
+                    <p>Patio laying, decking installation, fence repairs, and all hardscaping work to complete your outdoor area.</p>
+                    <span class="service-price">From £300/project</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Our Portfolio</p>
+                <h2>Recent <span class="text-accent">Transformations</span></h2>
+                <p class="section-desc">See the before & after of some of our favourite projects</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="landscaping">Landscaping</button>
+                <button class="filter-btn" data-filter="lawn">Lawn Care</button>
+                <button class="filter-btn" data-filter="planting">Planting</button>
+                <button class="filter-btn" data-filter="hardscape">Hardscaping</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="landscaping">
+                    <div class="portfolio-img" style="background-color: #a8d5a2;">
+                        <div class="portfolio-placeholder">
+                            <span>🏡</span>
+                            <p>Victorian Garden Restoration</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Victorian Garden Restoration</h3>
+                        <p>Complete redesign of a period property garden with heritage planting scheme</p>
+                        <span class="portfolio-tag">Landscaping</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="lawn">
+                    <div class="portfolio-img" style="background-color: #7ec87e;">
+                        <div class="portfolio-placeholder">
+                            <span>🌿</span>
+                            <p>Luxury Lawn Installation</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Luxury Lawn Installation</h3>
+                        <p>Premium turf laying with automated irrigation system for a flawless finish</p>
+                        <span class="portfolio-tag">Lawn Care</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="planting">
+                    <div class="portfolio-img" style="background-color: #f0c2d0;">
+                        <div class="portfolio-placeholder">
+                            <span>🌺</span>
+                            <p>Cottage Garden Design</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Cottage Garden Design</h3>
+                        <p>Romantic cottage-style planting with roses, lavender, and wildflower meadow</p>
+                        <span class="portfolio-tag">Planting</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="hardscape">
+                    <div class="portfolio-img" style="background-color: #d4c5a9;">
+                        <div class="portfolio-placeholder">
+                            <span>🪨</span>
+                            <p>Modern Patio & Pergola</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Modern Patio & Pergola</h3>
+                        <p>Contemporary outdoor living space with porcelain paving and cedar pergola</p>
+                        <span class="portfolio-tag">Hardscaping</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="landscaping">
+                    <div class="portfolio-img" style="background-color: #b5d8c7;">
+                        <div class="portfolio-placeholder">
+                            <span>🌲</span>
+                            <p>Japanese Zen Garden</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Japanese Zen Garden</h3>
+                        <p>Minimalist Japanese-inspired garden with raked gravel, acers, and water feature</p>
+                        <span class="portfolio-tag">Landscaping</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="planting">
+                    <div class="portfolio-img" style="background-color: #e8d5b7;">
+                        <div class="portfolio-placeholder">
+                            <span>🌻</span>
+                            <p>Allotment Setup</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Allotment Setup</h3>
+                        <p>Productive kitchen garden with raised beds, fruit trees, and composting area</p>
+                        <span class="portfolio-tag">Planting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Client Love</p>
+                <h2>What Our <span class="text-accent">Clients Say</span></h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Absolutely incredible transformation! Our garden went from an overgrown mess to a beautiful, relaxing oasis. The team were professional, friendly, and their attention to detail was outstanding."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SM</div>
+                            <div>
+                                <strong>Sarah Mitchell</strong>
+                                <span>Garden Redesign — Oxford</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"We've been using GreenThumb for weekly lawn maintenance for two years now. Our neighbours are always asking who does our garden! Reliable, reasonably priced, and fantastic results every time."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JR</div>
+                            <div>
+                                <strong>James Richardson</strong>
+                                <span>Weekly Maintenance — Headington</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The patio and fencing work was completed on time and on budget. The quality of craftsmanship is evident — it looks like it belongs in a magazine. Can't recommend them highly enough!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EP</div>
+                            <div>
+                                <strong>Emma Patterson</strong>
+                                <span>Patio Installation — Summertown</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-btn" id="prevBtn" aria-label="Previous testimonial">‹</button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="testimonial-btn" id="nextBtn" aria-label="Next testimonial">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Book Online</p>
+                <h2>Schedule Your <span class="text-accent">Gardening Service</span></h2>
+                <p class="section-desc">Pick a service, choose a date and time that suits you, and we'll take care of the rest</p>
+            </div>
+            <div class="booking-container">
+                <div class="booking-steps">
+                    <div class="step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <span>Service</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <span>Date & Time</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <span>Details</span>
+                    </div>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <!-- Step 1: Service Selection -->
+                    <div class="form-step active" id="step1">
+                        <h3>Choose Your Service</h3>
+                        <div class="service-options">
+                            <label class="service-option">
+                                <input type="radio" name="service" value="lawn-care" required>
+                                <div class="option-content">
+                                    <span class="option-icon">🌱</span>
+                                    <span class="option-name">Lawn Care & Maintenance</span>
+                                    <span class="option-price">From £35</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="garden-design">
+                                <div class="option-content">
+                                    <span class="option-icon">🌳</span>
+                                    <span class="option-name">Garden Design & Landscaping</span>
+                                    <span class="option-price">From £500</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="hedge-trimming">
+                                <div class="option-content">
+                                    <span class="option-icon">✂️</span>
+                                    <span class="option-name">Hedge Trimming & Pruning</span>
+                                    <span class="option-price">From £45</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="planting">
+                                <div class="option-content">
+                                    <span class="option-icon">🌸</span>
+                                    <span class="option-name">Planting & Flower Beds</span>
+                                    <span class="option-price">From £60</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="garden-clearance">
+                                <div class="option-content">
+                                    <span class="option-icon">🧹</span>
+                                    <span class="option-name">Garden Clearance</span>
+                                    <span class="option-price">From £150</span>
+                                </div>
+                            </label>
+                            <label class="service-option">
+                                <input type="radio" name="service" value="patio-fencing">
+                                <div class="option-content">
+                                    <span class="option-icon">🪨</span>
+                                    <span class="option-name">Patio & Fencing</span>
+                                    <span class="option-price">From £300</span>
+                                </div>
+                            </label>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-next" onclick="nextStep(1)">Continue →</button>
+                    </div>
+
+                    <!-- Step 2: Date & Time -->
+                    <div class="form-step" id="step2">
+                        <h3>Select Date &amp; Time</h3>
+                        <div class="calendar-container">
+                            <div class="calendar-header">
+                                <button type="button" class="cal-nav" id="prevMonth">‹</button>
+                                <h4 id="calendarMonth"></h4>
+                                <button type="button" class="cal-nav" id="nextMonth">›</button>
+                            </div>
+                            <div class="calendar-weekdays">
+                                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                            </div>
+                            <div class="calendar-days" id="calendarDays"></div>
+                        </div>
+                        <div class="time-slots">
+                            <h4>Available Time Slots</h4>
+                            <div class="slots-grid" id="timeSlots">
+                                <p class="slot-hint">Select a date to see available slots</p>
+                            </div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-outline btn-back" onclick="prevStep(2)">← Back</button>
+                            <button type="button" class="btn btn-primary btn-next" onclick="nextStep(2)">Continue →</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Personal Details -->
+                    <div class="form-step" id="step3">
+                        <h3>Your Details</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="John">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Smith">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="07700 900000">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="address">Property Address *</label>
+                                <input type="text" id="address" name="address" required placeholder="123 Garden Lane, Oxford, OX1 2AB">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="notes">Additional Notes</label>
+                                <textarea id="notes" name="notes" rows="3" placeholder="Tell us about your garden, any specific requirements, access details..."></textarea>
+                            </div>
+                        </div>
+                        <div class="booking-summary" id="bookingSummary"></div>
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-outline btn-back" onclick="prevStep(3)">← Back</button>
+                            <button type="submit" class="btn btn-primary">Confirm Booking ✓</button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Success Message -->
+                <div class="booking-success" id="bookingSuccess">
+                    <div class="success-icon">✓</div>
+                    <h3>Booking Confirmed!</h3>
+                    <p>Thank you for choosing GreenThumb Gardens. We've sent a confirmation to your email address. Our team will be in touch within 24 hours to confirm the details.</p>
+                    <div id="confirmationDetails" class="confirmation-details"></div>
+                    <button class="btn btn-primary" onclick="resetBooking()">Book Another Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Get In Touch</p>
+                <h2>Contact <span class="text-accent">Us</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h4>Visit Us</h4>
+                        <p>14 Blossom Lane<br>Oxford, OX2 7DP</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h4>Call Us</h4>
+                        <p><a href="tel:+441234567890">01234 567 890</a></p>
+                        <p class="contact-sub">Mon–Sat: 8am – 6pm</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h4>Email Us</h4>
+                        <p><a href="mailto:hello@greenthumbgardens.co.uk">hello@greenthumbgardens.co.uk</a></p>
+                        <p class="contact-sub">We reply within 24 hours</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">💬</div>
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">Facebook</a>
+                            <a href="#" aria-label="Instagram">Instagram</a>
+                            <a href="#" aria-label="Pinterest">Pinterest</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send Us a Message</h3>
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" name="name" required placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" name="email" required placeholder="you@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" name="subject" placeholder="How can we help?">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" name="message" rows="5" required placeholder="Tell us about your project or question..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="logo-icon">🌿</span>
+                        <span class="logo-text">GreenThumb<span class="logo-accent">Gardens</span></span>
+                    </div>
+                    <p>Transforming outdoor spaces across Oxfordshire with passion and expertise since 2011. Fully insured, DBS checked, and committed to sustainable practices.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Our Work</a></li>
+                        <li><a href="#booking">Book Online</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Lawn Care</li>
+                        <li>Garden Design</li>
+                        <li>Hedge Trimming</li>
+                        <li>Garden Clearance</li>
+                        <li>Patio & Fencing</li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Working Hours</h4>
+                    <ul>
+                        <li>Monday – Friday: 8am – 6pm</li>
+                        <li>Saturday: 9am – 4pm</li>
+                        <li>Sunday: Closed</li>
+                        <li class="footer-emergency">Emergency callouts available</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GreenThumb Gardens. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
